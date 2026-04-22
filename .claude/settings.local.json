@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip3 install *)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(pkill -f \"python3 bot.py\")",
+      "Bash(pkill -9 -f \"python3 bot.py\")",
+      "Bash(pkill -9 -f \"bot.py\")"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+# Bot secrets
+config.py
+
+# Guild settings (per-server data)
+settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
